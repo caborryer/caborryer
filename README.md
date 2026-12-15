@@ -4,7 +4,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/andreacorralesh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:corraleshyulia@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Medell%C3%ADn,%20Colombia-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Medellín, Colombia"/>
 </p>
 
 ---
