@@ -39,22 +39,6 @@ Antes de dedicarme al software fui **geóloga** (Universidad EAFIT). De esa etap
 
 ---
 
-## 💼 Experiencia destacada
-
-**🏦 Banco Patagonia** · Desarrolladora Senior · *2025*
-Migración de una base de datos bancaria heredada a una nueva arquitectura, con reestructuración de relaciones e índices que mejoraron notablemente el rendimiento de las consultas. Refactorización de la capa de servicios para eliminar llamadas innecesarias a APIs.
-
-**✈️ Sky Airline** · Desarrolladora Backend · *2022 – 2025*
-Arquitectura de microservicios (**NestJS + MongoDB**) para búsqueda, detalle y reserva de vuelos en tiempo real. Integración con **SABRE** y liderazgo del sistema de búsqueda de vuelos, el componente central de la plataforma.
-
-**🚚 Pulpo** · Desarrolladora Backend · *2021 – 2022*
-Servicios backend (**NestJS + SQL**) para una plataforma de gestión de flotas con más de 40 flotas. Implementación del módulo de notificaciones y recordatorios.
-
-**🧩 IATECH · JAYA** · Desarrolladora Full-Stack · *2020 – 2021*
-Reducción del **50 %** en el tiempo de búsqueda de clientes (Vue.js), **20 %** de mejora en experiencia de usuario y **10 %** menos tiempo administrativo gracias a buenas prácticas.
-
----
-
 ## 📊 Estadísticas
 
 <p align="center">
